@@ -4,7 +4,7 @@
 
 Windows 正式版：2.2.2 · 支持 Windows 10 / 11 · 需要 .NET Framework 4.x
 
-Mac 测试版：0.1.0 beta 1 · 支持 macOS 12 及以上 · Apple 芯片 / Intel
+Mac 测试版：0.1.1 beta 2 · 支持 macOS 12 及以上 · Apple 芯片 / Intel
 
 ## 下载
 
@@ -22,11 +22,13 @@ Mac 测试版：0.1.0 beta 1 · 支持 macOS 12 及以上 · Apple 芯片 / Inte
 
 ### Mac 测试版
 
-[下载 Mac 测试包 beta 1（Apple 芯片 / Intel）](https://github.com/yugh6/NaiJia/releases/download/macos-v0.1.0-beta.1/NaiJia-macOS-universal-beta1.zip) · [测试版说明](https://github.com/yugh6/NaiJia/releases/tag/macos-v0.1.0-beta.1)
+[下载 Mac 测试包 beta 2（Apple 芯片 / Intel）](https://github.com/yugh6/NaiJia/releases/download/macos-v0.1.1-beta.2/NaiJia-macOS-universal-beta2.zip) · [测试版说明](https://github.com/yugh6/NaiJia/releases/tag/macos-v0.1.1-beta.2)
 
 支持 macOS 12 及以上。完整解压后，将“奶家.app”拖入“应用程序”文件夹启动。Mac 版素材已包含在 App 内。
 
 这是尚未完成苹果开发者签名和公证的测试版，首次打开可能出现无法验证开发者的提示。建议先小范围试用并反馈。
+
+本次更新：角色缩小约 18%，修复归一／集合退出问题，分身自动向四周空位滑出。升级前请退出全部旧版桌宠。
 
 ## 开始使用
 
